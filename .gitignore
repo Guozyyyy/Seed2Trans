@@ -1,0 +1,14 @@
+# Local machine and model configuration
+.env
+.env.*
+!.env.example
+config.local.*
+
+# Training artifacts
+outputs/
+checkpoints/
+runs/
+logs/
+wandb/
+__pycache__/
+*.pyc

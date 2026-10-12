@@ -138,7 +138,7 @@ class ZhUgInstructionDataset(Dataset):
             return 1.0
         S = ALPHA * x + (1.0 - GAMMA) * y + GAMMA * z
 
-        S = max(0.0, min(100.0, S))
+        S = S / (1.0 + ALPHA) 
 
         w = WEIGHT_MIN + (WEIGHT_MAX - WEIGHT_MIN) * (S / 100.0)
         return float(w)
